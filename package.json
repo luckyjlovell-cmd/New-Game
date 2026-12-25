@@ -1,0 +1,14 @@
+{
+  "name": "lanterns-of-larkfen",
+  "version": "15.0.0",
+  "description": "Lanterns of Larkfen v15.0 — The Living World Overhaul (Offline Adventure RPG)",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run_tests.mjs",
+    "test:unit": "node tests/run_tests.mjs --unit",
+    "test:browser": "node tests/run_tests.mjs --browser"
+  },
+  "devDependencies": {
+    "ws": "^8.18.0"
+  }
+}
